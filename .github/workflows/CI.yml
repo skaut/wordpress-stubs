@@ -15,32 +15,32 @@ jobs:
       php-extensions: ast
     steps:
       - name: "Checkout"
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: "Setup PHP extension caching"
         id: extcache
-        uses: shivammathur/cache-extensions@v1
+        uses: shivammathur/cache-extensions@1.15.12
         with:
           php-version: ${{ env.php-version }}
           extensions: ${{ env.php-extensions }}
           key: php-extensions-${{ runner.os }}-${{ env.cache-version }}
 
       - name: "Cache extensions"
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: ${{ steps.extcache.outputs.dir }}
           key: ${{ steps.extcache.outputs.key }}
           restore-keys: ${{ steps.extcache.outputs.key }}
 
       - name: "Setup PHP"
-        uses: shivammathur/setup-php@v2
+        uses: shivammathur/setup-php@2.40.0
         with:
           php-version: ${{ env.php-version }}
           extensions: ${{ env.php-extensions }}
           coverage: none
 
       - name: "Cache Composer dependencies"
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: "~/.composer/cache"
           key: >-
