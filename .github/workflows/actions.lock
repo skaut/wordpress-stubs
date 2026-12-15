@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/CI.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
-        - 'shivammathur/cache-extensions@1.15.12'
+        - 'shivammathur/cache-extensions@1.15.13'
         - 'shivammathur/setup-php@2.40.0'
     '.github/workflows/dependabot-auto-merge.yml':
         - 'dependabot/fetch-metadata@v3.1.0'
@@ -34,9 +34,9 @@ dependencies:
         commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
         owner_id: 9919
         repo_id: 1217640442
-    'shivammathur/cache-extensions@1.15.12':
-        ref: '1.15.12'
-        commit: 'sha1-0769e8b0c165c62888174c0fe66557ca1616ae45'
+    'shivammathur/cache-extensions@1.15.13':
+        ref: '1.15.13'
+        commit: 'sha1-566a4203069e7a8ec65272359982486cf59ce81c'
         owner_id: 1571086
         repo_id: 240154559
     'shivammathur/setup-php@2.40.0':
